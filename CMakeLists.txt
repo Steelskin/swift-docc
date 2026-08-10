@@ -9,6 +9,13 @@ See https://swift.org/LICENSE.txt for license information
 
 cmake_minimum_required(VERSION 3.24)
 
+if(POLICY CMP0157)
+  cmake_policy(SET CMP0157 NEW)
+endif()
+if(POLICY CMP0195)
+  cmake_policy(SET CMP0195 NEW)
+endif()
+
 # FIXME: The C language is enabled as `GNUInstallDirs` requires the language to
 # function properly.  We must further enable the language in the initial set to
 # ensure that the correct linker is detected.
